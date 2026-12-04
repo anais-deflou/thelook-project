@@ -1,0 +1,147 @@
+
+# ==========================================
+# PYTHON
+# ==========================================
+
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+wheels/
+pip-wheel-metadata/
+
+# ==========================================
+# ENVIRONNEMENTS VIRTUELS
+# ==========================================
+
+venv/
+.venv/
+env/
+ENV/
+.virtualenv/
+.python-version
+
+# ==========================================
+# VS CODE
+# ==========================================
+
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# ==========================================
+# JUPYTER NOTEBOOKS
+# ==========================================
+
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+jupyter-outputs/
+
+# ==========================================
+# DATA ANALYSIS - DATA FILES
+# ==========================================
+
+# Raw data
+data/raw/
+data/external/
+
+# Fichiers de données volumineux
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.feather
+*.pkl
+*.pickle
+*.h5
+*.hdf5
+*.sqlite
+*.db
+
+# Fichiers compressés
+*.zip
+*.tar
+*.gz
+
+# ==========================================
+# OUTPUTS & VISUALISATIONS
+# ==========================================
+
+outputs/
+reports/figures/
+*.png
+*.jpg
+*.jpeg
+*.pdf
+
+# ==========================================
+# LOGS & TEMPORARY FILES
+# ==========================================
+
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# ==========================================
+# ENVIRONMENT VARIABLES & SECRETS
+# ==========================================
+
+.env
+.env.*
+!.env.example
+secrets/
+*.pem
+*.key
+
+# ==========================================
+# TESTS & COVERAGE
+# ==========================================
+
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# ==========================================
+# TYPE CHECKING & LINTING
+# ==========================================
+
+.mypy_cache/
+.ruff_cache/
+.pyright/
+.dmypy.json
+
+# ==========================================
+# MACHINE LEARNING
+# ==========================================
+
+mlruns/
+mlartifacts/
+wandb/
+.lightning/
+checkpoints/
+*.pt
+*.pth
+*.onnx
+*.joblib
+
+# ==========================================
+# SYSTEM FILES
+# ==========================================
+
+.DS_Store
+._*
+.Spotlight-V100/
+.Trashes/
+Desktop.ini
